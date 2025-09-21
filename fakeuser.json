@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Daniel",
+    "l_name": "Rosenberg",
+    "phone": "+1-202-555-0198",
+    "id": "USR10284",
+    "email": "daniel.rosenberg@example.com",
+    "country": "USA"
+  },
+  {
+    "name": "Sofia",
+    "l_name": "Kovács",
+    "phone": "+36-30-555-2741",
+    "id": "USR20475",
+    "email": "sofia.kovacs@example.hu",
+    "country": "Hungary"
+  },
+  {
+    "name": "Liam",
+    "l_name": "O'Connor",
+    "phone": "+44-7700-900245",
+    "id": "USR35862",
+    "email": "liam.oconnor@example.co.uk",
+    "country": "UK"
+  },
+  {
+    "name": "Yael",
+    "l_name": "Ben-David",
+    "phone": "+972-54-555-1327",
+    "id": "USR49327",
+    "email": "yael.bendavid@example.co.il",
+    "country": "Israel"
+  },
+  {
+    "name": "Mateo",
+    "l_name": "Fernández",
+    "phone": "+34-612-555-982",
+    "id": "USR57941",
+    "email": "mateo.fernandez@example.es",
+    "country": "Spain"
+  }
+]
